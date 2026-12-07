@@ -8,7 +8,8 @@ lets that precision pinpoint the driver's location as "outside": the
 machine's cheerful confidence confessing, in its own vocabulary, that
 it has no idea where anyone is.
 
-Standard library only, no network, deterministic output.
+The line is 79 characters, inside the gate's 1 to 200. Standard
+library only, no network, deterministic output.
 """
 
 import os
